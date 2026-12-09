@@ -1,0 +1,19 @@
+{
+  "name": "agentic-bem-plugin",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "install:agy": "bun run build && agy plugin install ./dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "arktype": "^3.0.5",
+    "knap": "^0.6.0"
+  }
+}
